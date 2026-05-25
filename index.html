@@ -35,6 +35,7 @@
       <nav class="nav" data-nav>
         <a href="#about">Про музей</a>
         <a href="#collection">Колекція</a>
+        <a href="#history">Історія</a>
         <a href="#events">Події</a>
         <a href="#workshop">Майстерня</a>
         <a class="nav-cta" href="#contacts">Контакти</a>
@@ -74,7 +75,7 @@
         </aside>
       </section>
 
-      <section class="intro-band" id="about">
+      <section class="intro-band" id="about" data-reveal>
         <div class="section-shell split">
           <div class="about-title">
             <div class="museum-mark" aria-hidden="true">
@@ -94,7 +95,7 @@
         </div>
       </section>
 
-      <section class="section-shell manifesto" aria-label="Місія музею">
+      <section class="section-shell manifesto" aria-label="Місія музею" data-reveal>
         <div class="manifesto-card">
           <p class="section-label">Місія</p>
           <h2>Ми зберігаємо машини, які допомагають побачити історію наживо.</h2>
@@ -121,7 +122,7 @@
         </div>
       </section>
 
-      <section class="section-shell collection" id="collection">
+      <section class="section-shell collection" id="collection" data-reveal>
         <div class="section-heading">
           <p class="section-label">Колекція</p>
           <h2>Техніка, навколо якої збирається спільнота.</h2>
@@ -139,6 +140,20 @@
               <p class="card-kicker">Військова техніка</p>
               <h3>Dodge WC-54 Ambulance, 1954</h3>
               <p>Американська військова машина середини XX століття, що показує роль транспорту, евакуації та польової служби в історії війська.</p>
+              <dl class="spec-list" aria-label="Паспорт експоната">
+                <div>
+                  <dt>Тип</dt>
+                  <dd>санітарний автомобіль</dd>
+                </div>
+                <div>
+                  <dt>Походження</dt>
+                  <dd>США</dd>
+                </div>
+                <div>
+                  <dt>Згадки</dt>
+                  <dd>КПІ, Leopolis Grand Prix</dd>
+                </div>
+              </dl>
             </div>
           </article>
 
@@ -181,7 +196,45 @@
         </div>
       </section>
 
-      <section class="experience" aria-label="Наш підхід">
+      <section class="history-proof" id="history" data-reveal>
+        <div class="section-shell history-layout">
+          <div class="history-copy">
+            <p class="section-label">Історичний контекст</p>
+            <h2>Техніка УВІМ працює в експозиціях, де важливі факти, дати і пам'ять.</h2>
+            <p>
+              Ми показуємо військову ретротехніку не як декорацію, а як матеріальне свідчення подій. Саме тому поруч із машинами з'являються історичні довідки, реконструкторські сцени, моделі, архівні матеріали і пояснення для відвідувачів.
+            </p>
+            <div class="history-kpis" aria-label="Публічно підтверджені згадки">
+              <span>2018 OldCarLand</span>
+              <span>2023 Leopolis</span>
+              <span>2024 КПІ</span>
+            </div>
+          </div>
+
+          <div class="source-cards" aria-label="Публічні згадки про експозиції УВІМ">
+            <article>
+              <span>2024</span>
+              <h3>“Оверлорд” і “Френтік” у КПІ</h3>
+              <p>Державний політехнічний музей КПІ експонував американську військову авторетротехніку, пов'язану з операціями антигітлерівської коаліції 1944 року. У матеріалі згадані УВІМ, Анатолій Шумський, Dodge WC54, Willys MB і Dodge WC51.</p>
+              <a href="https://kpi.ua/2024-kp23-dpm" target="_blank" rel="noreferrer">Джерело: КПІ</a>
+            </article>
+            <article>
+              <span>2023</span>
+              <h3>Leopolis Grand Prix</h3>
+              <p>OBOZ.UA описав експозицію УВІМ як показ військової техніки часів Другої світової: Dodge WC54, Willys MB і рідкісний повнопривідний ГАЗ-61-73.</p>
+              <a href="https://news.obozrevatel.com/ukr/auto/news/u-lvovi-projshov-blagodijnij-retro-festival-leopolis-grand-prix.htm" target="_blank" rel="noreferrer">Джерело: OBOZ.UA</a>
+            </article>
+            <article>
+              <span>2018</span>
+              <h3>Військовий табір OldCarLand</h3>
+              <p>Gazeta.ua згадувала повномасштабний військовий табір із гусеничною технікою, санітарними машинами, армійським наметом і польовою кухнею. Транспорт надали Міноборони та Український військово-історичний музей.</p>
+              <a href="https://gazeta.ua/articles/car-newspaper/_brezhnyev-viddav-avtivku-donci-bo-jomu-ne-podobavsya-yaskravij-kolir/861934" target="_blank" rel="noreferrer">Джерело: Gazeta.ua</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="experience" aria-label="Наш підхід" data-reveal>
         <div class="section-shell experience-layout">
           <div>
             <p class="section-label">Наш підхід</p>
@@ -208,7 +261,7 @@
         </div>
       </section>
 
-      <section class="events" id="events">
+      <section class="events" id="events" data-reveal>
         <div class="section-shell events-layout">
           <div class="events-copy">
             <p class="section-label">Події</p>
@@ -219,7 +272,7 @@
             <a class="text-link" href="#contacts">Запросити експозицію</a>
           </div>
 
-          <div class="event-board" aria-label="Приклади подій">
+          <div class="event-board timeline-board" aria-label="Приклади подій">
             <article>
               <time datetime="2022-07">Липень 2022</time>
               <h3>Офіційний запуск сторінки</h3>
@@ -229,6 +282,11 @@
               <time datetime="2023-06">Червень 2023</time>
               <h3>Leopolis Grand Prix</h3>
               <p>Публічна участь у ретро події у Львові з демонстрацією історичної техніки та фотоекспозицією.</p>
+            </article>
+            <article>
+              <time datetime="2024-06">Червень 2024</time>
+              <h3>Виставка у ДПМ КПІ</h3>
+              <p>Експозиція про операції “Оверлорд” і “Френтік” показала військову авторетротехніку Другої світової та її роль у союзницьких операціях.</p>
             </article>
             <article>
               <time datetime="2024-09">Вересень 2024</time>
@@ -244,7 +302,7 @@
         </div>
       </section>
 
-      <section class="workshop" id="workshop">
+      <section class="workshop" id="workshop" data-reveal>
         <div class="section-shell workshop-layout">
           <div class="workshop-photo">
             <img src="assets/leopolis-03.jpg" alt="Історична техніка в експозиції">
@@ -262,7 +320,7 @@
         </div>
       </section>
 
-      <section class="section-shell gallery" aria-labelledby="gallery-title">
+      <section class="section-shell gallery" aria-labelledby="gallery-title" data-reveal>
         <div class="section-heading compact">
           <p class="section-label">Фотоматеріали</p>
           <h2 id="gallery-title">Техніка, події, люди.</h2>
@@ -284,7 +342,7 @@
         </div>
       </section>
 
-      <section class="join" id="join">
+      <section class="join" id="join" data-reveal>
         <div class="section-shell join-layout">
           <div>
             <p class="section-label">Долучитися</p>
@@ -310,7 +368,7 @@
         </div>
       </section>
 
-      <section class="contacts" id="contacts">
+      <section class="contacts" id="contacts" data-reveal>
         <div class="section-shell contact-layout">
           <div>
             <p class="section-label">Контакти</p>
